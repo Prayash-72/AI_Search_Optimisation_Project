@@ -24,6 +24,7 @@ def calculate_distance(city_a, city_b):
     """
     fn 0.2
     Calculate and return the distance between two cities.
+    Euclidean distance
     """
     x1, y1 = cities_coords[city_a]
     x2, y2 = cities_coords[city_b]

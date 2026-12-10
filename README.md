@@ -1,8 +1,10 @@
 ## Author
 
+```text
 Prayash Poudel
 University of the West of England (UWE Bristol)
 Module: AI for Search and Optimisation
+```
 
 # Travelling Salesman Problem
 
